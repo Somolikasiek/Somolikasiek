@@ -14,9 +14,9 @@
 - Proper citation and research: Saving references and citing sources correctly using tools like Zotero to avoid plagiarism.
 - Responsible AI use: Using AI as a helper to learn and brainstorm ideas, rather than just copying answers.
 ## 🛠️ Tools I Use
-- Zotero: Save and cite sources
-- ChatGPT: Research and brainstorm main ideas
-- Gemini: Explain concepts and draft text
-- Canva: Make posters and presentation slides
+- **Zotero**: Save and cite sources
+- **ChatGPT**: Research and brainstorm main ideas
+- **Gemini**: Explain concepts and draft text
+- **Canva**: Make posters and presentation slides
 ## Contact
 A professional only [https://www.instagram.com/borntobejellyfishh?lqvp=bXcwZnQyeXQza2pr]
